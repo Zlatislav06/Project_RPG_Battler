@@ -28,6 +28,8 @@
 
 Показване на статистиките на героя на втория играч:
 <img width="1355" height="273" alt="image" src="https://github.com/user-attachments/assets/3d76039c-8577-4df2-99a6-fec41d395ac2" />
+
+Вървене на битката:
 <img width="1353" height="228" alt="image" src="https://github.com/user-attachments/assets/6b4e8b37-d3ea-4bae-b8db-8de9f4aa0dbd" />
 <img width="1358" height="603" alt="image" src="https://github.com/user-attachments/assets/267e48d8-01f8-4c8f-9e53-93409d15ea86" />
 <img width="1351" height="656" alt="image" src="https://github.com/user-attachments/assets/0e5b49fa-c4a6-4242-bd8e-0ef4181793ea" />
